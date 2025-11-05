@@ -31,6 +31,7 @@ Thumbs.db
 dist/
 build/
 *.tsbuildinfo
+.vite/
 
 # Temporary files
 tmp/
@@ -49,4 +50,12 @@ temp/
 # Prisma
 # Uncomment if you don't want to commit migrations
 # prisma/migrations/
+
+# Frontend
+frontend/dist/
+frontend/.vite/
+
+# Backend
+backend/dist/
+backend/.env
 
